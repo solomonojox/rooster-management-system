@@ -129,6 +129,8 @@ In app.json:
   }
 }
 
+use https://fasma-superadmin.onrender.com as base url
+
 📁 Project Structure
 ├── app/ (Expo Router screens) ├── Constants/ ├── hooks/ ├── src/ └──features/ │ └── publications/ │ └── roster/ │ ├── components/ │ ├── store/ │ ├── hooks/ │ └── services/ └──services/ ├── shared/ │ ├── theme/ │ └── utils/ └── services/ ├── store/ ├── types/ ├── utils/
 

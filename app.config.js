@@ -5,7 +5,7 @@ const baseConfig = {
     slug: "rooster-manager",
     version: "1.0.0",
     orientation: "portrait",
-    icon: "./assets/images/jb_logo.png",
+    icon: "./assets/images/adaptive-icon.png",
     scheme: "mobile",
     userInterfaceStyle: "automatic",
     newArchEnabled: true,

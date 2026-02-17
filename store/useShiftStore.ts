@@ -25,6 +25,7 @@ export const useShiftStore = create<ShiftState>((set) => ({
             if (room) params.room = room
 
             const response = await api.get(`/apiv2/shift/get-all`, { params })
+            console.log('Test',response.data.data)
 
             set({
                 shifts: response.data.data,
@@ -40,8 +41,7 @@ export const useShiftStore = create<ShiftState>((set) => ({
 
     createShift: async (data) => {
         try {
-            const res = await api.post(`/apiv2/shift/create`, data)
-            return res
+            await api.post(`/apiv2/shift/create`, data)
         } catch (error: any) {
             set({ error: error.message })
         }
